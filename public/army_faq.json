@@ -19,9 +19,9 @@
       "en": "How is military service carried out?"
     },
     "answer": {
-      "kz": "Әскери қызмет — әр азаматтың конституциялық борышы. Конституция РК, 36‑бап; тәртібі мен мерзімі «О воинской обязанности и военной службе» заңы бойынша реттеледі.",
-      "ru": "Военная служба — конституционный долг гражданина. Конституция РК, ст. 36; порядок и сроки службы регулируются Законом «О воинской обязанности и военной службе».",
-      "en": "Military service is the constitutional duty of every citizen. Constitution of the Republic of Kazakhstan, Article 36; the procedure and terms are regulated by the Law «On Military Duty and Military Service»."
+      "kz": "Қазақстан Республикасын қорғау – әр азаматтың қасиетті борышы және міндеті (ҚР Конституциясы, 36-бап). Әскери қызметтің тәртібін «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV) реттейді.",
+      "ru": "Защита Республики Казахстан – священный долг и обязанность каждого гражданина (Конституция РК, ст. 36). Порядок прохождения службы регулирует Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012).",
+      "en": "Defending the Republic of Kazakhstan is the sacred duty and obligation of every citizen (Constitution of Kazakhstan, Article 36). Military service is regulated by the Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012)."
     },
     "priority": "low"
   },
@@ -45,9 +45,9 @@
       "en": "What is the length of military service?"
     },
     "answer": {
-      "kz": "Әскери қызмет мерзімі әскер түріне және жарамдылық категориясына байланысты. «О воинской обязанности и военной службе» заңы 5‑6‑баптарда көрсетілген.",
-      "ru": "Срок службы зависит от рода войск и категории годности. Закон «О воинской обязанности и военной службе», ст. 5‑6.",
-      "en": "The length of military service depends on the type of troops and fitness category. Law «On Military Duty and Military Service», Articles 5‑6."
+      "kz": "Мерзімді әскери қызметтің мерзімі – 12 ай. «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 24-бап.",
+      "ru": "Срок срочной воинской службы – 12 месяцев. Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 24.",
+      "en": "Conscript service lasts 12 months. Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 24."
     }
   },
   {
@@ -69,9 +69,9 @@
       "en": "How is fitness for military service determined?"
     },
     "answer": {
-      "kz": "Әскери қызметке жарамдылық әскери‑медициналық комиссияның қорытындысына байланысты. Категориялар «О воинской обязанности и военной службе» заңы бойынша анықталады.",
-      "ru": "Годность к службе определяется военно‑медицинской комиссией. Категории годности регулируются Законом «О воинской обязанности и военной службе».",
-      "en": "Fitness for service is determined by the military medical commission. Fitness categories are defined by the Law «On Military Duty and Military Service»."
+      "kz": "Әскери қызметке жарамдылықты медициналық комиссия анықтайды. Жарамдылық санаттары Әскери-дәрігерлік сараптама қағидаларында белгіленген. «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 29-бап.",
+      "ru": "Годность к службе определяет медицинская комиссия. Категории годности установлены Правилами военно-врачебной экспертизы. Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 29.",
+      "en": "Fitness for service is determined by a medical commission. Fitness categories are set by the Rules of Military Medical Examination. Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 29."
     }
   },
   {
@@ -88,9 +88,9 @@
       "en": "Can I get a deferral from military service?"
     },
     "answer": {
-      "kz": "Әскери қызметті кейінге қалдыру заңмен белгіленген жағдайларда беріледі: оқу, денсаулық, отбасы жағдайлары. «О воинской обязанности и военной службе» 10‑бап.",
-      "ru": "Отсрочка предоставляется по закону: учеба, здоровье, семейные обстоятельства. Закон «О воинской обязанности и военной службе», ст. 10.",
-      "en": "Deferrals are granted by law: education, health, family circumstances. Law «On Military Duty and Military Service», Article 10."
+      "kz": "Әскери қызметке шақыруды кейінге қалдыру мына негіздер бойынша беріледі: отбасылық жағдай, білім алуды жалғастыру, денсаулық жағдайы және заңда көрсетілген басқа себептер. «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 35-бап. Әскерге шақырудан босату негіздері – 36-бапта.",
+      "ru": "Отсрочка от призыва предоставляется: по семейным обстоятельствам, для продолжения образования, по состоянию здоровья и по другим причинам, указанным в законе. Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 35. Основания освобождения от призыва – ст. 36.",
+      "en": "A deferral from conscription is granted for family circumstances, to continue education, for health reasons and on other grounds listed in the law. Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 35. Grounds for exemption from conscription are in Article 36."
     }
   },
   {
@@ -112,9 +112,9 @@
       "en": "What happens if one evades military service?"
     },
     "answer": {
-      "kz": "Әскери қызметтен жалтару заң бойынша жауапкершілікке тартылады. «О воинской обязанности и военной службе» 25‑бап.",
-      "ru": "Уклонение от службы влечет ответственность по закону. Закон «О воинской обязанности и военной службе», ст. 25.",
-      "en": "Evasion of military service entails legal liability. Law «On Military Duty and Military Service», Article 25."
+      "kz": "Әскери қызметке шақырудан жалтару үшін қылмыстық жауапкершілік көзделген: ҚР Қылмыстық кодексі, 387-бап. Медициналық куәландырудан немесе жиындардан жалтару – ҚР Әкімшілік құқық бұзушылық туралы кодексі, 648-бап.",
+      "ru": "За уклонение от призыва на воинскую службу предусмотрена уголовная ответственность: Уголовный кодекс РК, ст. 387. За уклонение от медицинского обследования или сборов – Кодекс РК об административных правонарушениях, ст. 648.",
+      "en": "Evading conscription is a criminal offence: Criminal Code of Kazakhstan, Article 387. Evading a medical examination or military training is an administrative offence: Code of Administrative Offences, Article 648."
     }
   },
   {
@@ -135,9 +135,9 @@
       "en": "What documents are required for conscription?"
     },
     "answer": {
-      "kz": "Құжаттар: төлқұжат, приписное куәлік немесе әскери билет, медициналық анықтама. «О воинской обязанности и военной службе» заңы 7‑бап.",
-      "ru": "Документы: паспорт, приписное свидетельство или военный билет, медицинская справка. Закон «О воинской обязанности и военной службе», ст. 7.",
-      "en": "Documents: passport, registration certificate or military ID, medical certificate. Law «On Military Duty and Military Service», Article 7."
+      "kz": "Ер азаматтар 17 жасқа толған жылы жергілікті әскери басқару органына тіркеледі (тіркеу тәртібі – «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 16-бап). Әскери билет – тұрақты жеке әскери есеп құжаты (1-бап, 8-тармақ). Қажетті құжаттардың нақты тізімін жергілікті әскери басқару органынан (әскери комиссариаттан) нақтылаңыз.",
+      "ru": "Граждане мужского пола в год 17-летия приписываются к местному органу военного управления (порядок приписки – Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 16). Военный билет – бессрочный личный учетно-воинский документ (ст. 1, п. 8). Точный перечень документов уточняйте в местном органе военного управления (военкомате).",
+      "en": "Male citizens are registered with the local military administration in the year they turn 17 (Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 16). The military ID is a permanent personal military registration document (Article 1, point 8). Check the exact list of documents with your local military administration (military commissariat)."
     }
   },
   {
@@ -148,7 +148,9 @@
       "жалоб",
       "пожаловаться",
       "complain",
-      "commissariat"
+      "commissariat",
+      "обжал",
+      "appeal"
     ],
     "question": {
       "kz": "Әскери комиссариатқа шағым қалай беруге болады?",
@@ -156,9 +158,9 @@
       "en": "How can I file a complaint against the military commissariat?"
     },
     "answer": {
-      "kz": "Шағымды жоғары әскери комиссариатқа, прокуратураға немесе мемлекеттік қызмет порталы арқылы беруге болады. «О воинской обязанности и военной службе» 9‑бап.",
-      "ru": "Жалобу можно подать в вышестоящий военный комиссариат, прокуратуру или через портал госуслуг. Закон «О воинской обязанности и военной службе», ст. 9.",
-      "en": "A complaint can be filed to the higher military commissariat, the prosecutor's office, or via the government services portal. Law «On Military Duty and Military Service», Article 9."
+      "kz": "Шақыру комиссиясының шешіміне заңда белгіленген тәртіппен шағымдануға болады (28-бап, 3-тармақ). Аудандық комиссия шешімдеріне шағымдарды облыстық шақыру комиссиясы қарайды (28-бап, 2-тармақ). Шешімге жоғары тұрған органға немесе сотқа да шағымдануға болады (6-бап, 3-1-тармақ). «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV).",
+      "ru": "Решение призывной комиссии можно обжаловать в порядке, установленном законом (ст. 28, п. 3). Жалобы на решения районных комиссий рассматривает областная призывная комиссия (ст. 28, п. 2). Обжаловать решение можно также в вышестоящий орган или в суд (ст. 6, п. 3-1). Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012).",
+      "en": "A decision of the conscription commission can be appealed as provided by law (Article 28, point 3). Complaints about district commissions are reviewed by the regional conscription commission (Article 28, point 2). You can also appeal to a higher authority or to court (Article 6, point 3-1). Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012)."
     }
   },
   {
@@ -173,9 +175,9 @@
       "en": "Is it possible to serve under contract?"
     },
     "answer": {
-      "kz": "Иә, келісімшарт бойынша қызметке кіруге болады. «О воинской обязанности и военной службе» 15‑бап.",
-      "ru": "Да, возможна служба по контракту. Закон «О воинской обязанности и военной службе», ст. 15.",
-      "en": "Yes, it is possible to serve under a contract. Law «On Military Duty and Military Service», Article 15."
+      "kz": "Иә, келісімшарт бойынша әскери қызметке кіруге болады. Үміткерлерге қойылатын талаптар – «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 38-бап; келісімшарттың мерзімі мен жасалу тәртібі – 40-бап.",
+      "ru": "Да, на воинскую службу можно поступить по контракту. Требования к кандидатам – Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 38; срок контракта и порядок его заключения – ст. 40.",
+      "en": "Yes, you can join military service under a contract. Requirements for candidates are in Article 38 of the Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012); the contract term and how it is concluded are in Article 40."
     }
   },
   {
@@ -191,9 +193,9 @@
       "en": "What is the military reserve?"
     },
     "answer": {
-      "kz": "Әскери қызметтен өткен азаматтар резервте тіркеледі. «О воинской обязанности и военной службе» 20‑бап.",
-      "ru": "Граждане, прошедшие службу, состоят в резерве. Закон «О воинской обязанности и военной службе», ст. 20.",
-      "en": "Citizens who have completed service are registered in the reserve. Law «On Military Duty and Military Service», Article 20."
+      "kz": "Әскери қызметті аяқтаған азаматтар запасқа есепке алынады (запасқа есепке алу – «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 41-бап). Запаста болудың шекті жасы – 42-бап.",
+      "ru": "Граждане, прошедшие службу, зачисляются в запас (Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 41). Предельный возраст пребывания в запасе – ст. 42.",
+      "en": "Citizens who have completed service are enrolled in the reserve (Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 41). The maximum age for being in the reserve is set in Article 42."
     }
   },
   {
@@ -212,9 +214,9 @@
       "en": "Is military training mandatory for reservists?"
     },
     "answer": {
-      "kz": "Иә, резервтегі азаматтар үшін әскери дайындық міндетті. «О воинской обязанности и военной службе» 22‑бап.",
-      "ru": "Да, военная подготовка обязательна для граждан запаса. Закон «О воинской обязанности и военной службе», ст. 22.",
-      "en": "Yes, military training is mandatory for reservists. Law «On Military Duty and Military Service», Article 22."
+      "kz": "Запастағы әскери міндеттілер әскери жиындарға шақырылуы мүмкін. Жиындарға шақыру – «Әскери қызмет және әскери қызметшілердің мәртебесі туралы» ҚР Заңы (2012 жылғы 16 ақпандағы № 561-IV), 33-бап; жиындардан өту тәртібі – 43-бап.",
+      "ru": "Военнообязанные, состоящие в запасе, могут призываться на воинские сборы. Призыв на сборы – Закон РК «О воинской службе и статусе военнослужащих» (№ 561-IV от 16.02.2012), ст. 33; порядок прохождения сборов – ст. 43.",
+      "en": "Reservists may be called up for military training. Call-up for training: Law of the Republic of Kazakhstan \"On Military Service and the Status of Military Personnel\" (No. 561-IV of 16 February 2012), Article 33; how training is carried out: Article 43."
     }
   }
 ]
