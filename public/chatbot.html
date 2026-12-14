@@ -40,6 +40,12 @@
                 text-align: right;
             }
 
+            .disclaimer {
+                font-size: 0.9rem;
+                color: #666;
+                margin-bottom: 10px;
+            }
+
             .bot-message {
                 background-color: #f1f1f1;
                 padding: 6px 10px;
@@ -71,6 +77,8 @@
             <h1>Qoryqpa Чат-бот</h1>
             <p class="chat-intro">Бұл бөлімде сіз құқықтық немесе ақпараттық көмек ала аласыз.</p>
 
+            <p class="disclaimer" id="disclaimer"></p>
+
             <div class="chat-box" id="messages"></div>
 
             <div class="chat-input">
@@ -89,19 +97,18 @@
             const sendBtn = document.getElementById("sendBtn");
             const languageSelector = document.getElementById("languageSelector");
 
-            let faq = [];
+            const DISCLAIMER = {
+                kz: "Qoryqpa заң туралы жалпы ақпарат береді және заңгердің кеңесін алмастырмайды.",
+                ru: "Qoryqpa дает общую правовую информацию и не заменяет консультацию юриста.",
+                en: "Qoryqpa gives general legal information and does not replace advice from a lawyer."
+            };
+            const disclaimer = document.getElementById("disclaimer");
 
-            // Загружаем справочник
-            async function loadFaq() {
-                try {
-                    const res = await fetch("/army_faq.json");
-                    faq = await res.json();
-                } catch (err) {
-                    console.error("Не удалось загрузить справочник:", err);
-                }
+            function showDisclaimer() {
+                disclaimer.textContent = DISCLAIMER[languageSelector.value];
             }
-
-            loadFaq();
+            showDisclaimer();
+            languageSelector.addEventListener("change", showDisclaimer);
 
             function addMessage(text, type) {
                 const messageDiv = document.createElement("div");
@@ -111,58 +118,25 @@
                 messagesContainer.scrollTop = messagesContainer.scrollHeight;
             }
 
-            function detectLanguage(text) {
-                const englishRegex = /[a-zA-Z]/;
-                const kazakhRegex = /[әіңғүұөқһіӘІҢҒҮҰӨҚҺ]/i; // уникальные казахские буквы
-                const cyrillicRegex = /[а-яА-ЯёЁ]/; // русские буквы
-
-                if (englishRegex.test(text) && !cyrillicRegex.test(text)) return "en";
-                if (kazakhRegex.test(text)) return "kz";
-                if (cyrillicRegex.test(text)) return "ru";
-
-                return null;
-            }
-
-            function getBotReply(message, lang) {
-                const text = message.toLowerCase().trim();
-
-                // точное совпадение
-                for (const item of faq) {
-                    if (item.question[lang] && item.question[lang].toLowerCase().trim() === text) {
-                        return item.answer[lang] || item.answer["ru"];
-                    }
-                }
-
-                // поиск по ключевым словам
-                for (const item of faq) {
-                    if (item.keywords && item.keywords.some(k => text.includes(k.toLowerCase()))) {
-                        return item.answer[lang] || item.answer["ru"];
-                    }
-                }
-
-                // fallback
-                return lang === "ru" ?
-                "Извините, я пока не знаю, как ответить на это." :
-                    lang === "kz" ?
-                "Кешіріңіз, мен әлі қалай жауап беруді білмеймін." :
-                    "Sorry, I don't know how to respond to that yet.";
-            }
-
-
-            function sendMessage() {
+            // Поиск ответа делает сервер (server.js), страница только показывает переписку
+            async function sendMessage() {
                 const userText = userInput.value.trim();
                 if (!userText) return;
 
                 addMessage(userText, "user");
-
-                const detectedLang = detectLanguage(userText);
-                const language = detectedLang || languageSelector.value;
-
-                const reply = getBotReply(userText, language);
-
-                addMessage(reply, "bot");
-
                 userInput.value = "";
+
+                try {
+                    const res = await fetch("/chat", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ message: userText, language: languageSelector.value })
+                    });
+                    const data = await res.json();
+                    addMessage(data.reply, "bot");
+                } catch (err) {
+                    addMessage("Сервер недоступен. Попробуйте позже.", "bot");
+                }
             }
 
             sendBtn.addEventListener("click", sendMessage);
