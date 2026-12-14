@@ -75,3 +75,5 @@ Use word stems as keywords, and cite the article of law in every answer.
 
 **Yerkezhan Ramash**: QA engineer and Kazakh philologist, working on language access and ethical AI.  
 Started as the final project for Harvard's CS50x.
+
+*Refactored with the help of an AI assistant (Claude); all changes reviewed by the author.*
