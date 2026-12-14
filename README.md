@@ -4,7 +4,7 @@
 
 🌐 **Live demo:** https://cupofteain.github.io/Qoryqpa/  
 🎥 **Video demo:** https://youtu.be/U7LJxLv1Olw  
-📄 **Related research:** [AI for Social Justice: Ethical and Inclusive Legal Assistance through Chatbots](https://doi.org/10.5281/zenodo.17277574)
+📄 **Related research:** [AI for Social Justice: Ethical and Inclusive Legal Assistance through Chatbots](https://doi.org/10.5281/zenodo.25154475)
 
 > ⚠️ Qoryqpa gives general legal information. It is **not legal advice** and does not replace a lawyer.
 
