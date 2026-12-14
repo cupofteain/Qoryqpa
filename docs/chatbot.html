@@ -65,6 +65,7 @@
                 <li><a href="about.html">Біз туралы</a></li>
                 <li><a href="chatbot.html" class="active">Чат-бот</a></li>
                 <li><a href="constitution.html">Конституция</a></li>
+        <li><a href="help.html" data-text="help">Заңгерге жүгіну</a></li>
             </ul>
             <select id="languageSelector" class="language-selector">
                 <option value="kz">Қазақша</option>
@@ -89,26 +90,42 @@
 
         <footer class="footer">
             <p>© 2025 Qoryqpa. Барлық құқықтар қорғалған.</p>
+    <p class="footer-disclaimer">⚖️ Qoryqpa заң кеңесі емес · Это не юридическая консультация · Not legal advice. <a href="help.html">Заңгерге жүгіну / Обратиться к юристу / Get legal help</a></p>
         </footer>
 
-        <script>
+        <script type="module">
+            import { getReply, KNOWLEDGE_FILES } from "./bot.js";
+
             const messagesContainer = document.getElementById("messages");
             const userInput = document.getElementById("userInput");
             const sendBtn = document.getElementById("sendBtn");
             const languageSelector = document.getElementById("languageSelector");
-
-            const DISCLAIMER = {
-                kz: "Qoryqpa заң туралы жалпы ақпарат береді және заңгердің кеңесін алмастырмайды.",
-                ru: "Qoryqpa дает общую правовую информацию и не заменяет консультацию юриста.",
-                en: "Qoryqpa gives general legal information and does not replace advice from a lawyer."
-            };
             const disclaimer = document.getElementById("disclaimer");
 
+            const DISCLAIMER = {
+                kz: "Бұл заң кеңесі емес. Qoryqpa жалпы ақпарат береді және заңгердің кеңесін алмастырмайды.",
+                ru: "Это не юридическая консультация. Qoryqpa дает общую информацию и не заменяет юриста.",
+                en: "This is not legal advice. Qoryqpa gives general information and does not replace a lawyer."
+            };
+            const HELP_LINK = { kz: "Заңгерге жүгіну", ru: "Обратиться к юристу", en: "Get legal help" };
+
             function showDisclaimer() {
-                disclaimer.textContent = DISCLAIMER[languageSelector.value];
+                const lang = languageSelector.value;
+                disclaimer.innerHTML = "";
+                disclaimer.append(DISCLAIMER[lang] + " ");
+                const link = document.createElement("a");
+                link.href = "help.html";
+                link.textContent = HELP_LINK[lang] + " →";
+                disclaimer.append(link);
             }
             showDisclaimer();
             languageSelector.addEventListener("change", showDisclaimer);
+
+            // Загружаем все файлы базы знаний (армия, мошенничество)
+            let faq = [];
+            const ready = Promise.all(
+                KNOWLEDGE_FILES.map(file => fetch(file).then(res => res.json()))
+            ).then(parts => { faq = parts.flat(); });
 
             function addMessage(text, type) {
                 const messageDiv = document.createElement("div");
@@ -118,7 +135,6 @@
                 messagesContainer.scrollTop = messagesContainer.scrollHeight;
             }
 
-            // Поиск ответа делает сервер (server.js), страница только показывает переписку
             async function sendMessage() {
                 const userText = userInput.value.trim();
                 if (!userText) return;
@@ -126,17 +142,9 @@
                 addMessage(userText, "user");
                 userInput.value = "";
 
-                try {
-                    const res = await fetch("/chat", {
-                        method: "POST",
-                        headers: { "Content-Type": "application/json" },
-                        body: JSON.stringify({ message: userText, language: languageSelector.value })
-                    });
-                    const data = await res.json();
-                    addMessage(data.reply, "bot");
-                } catch (err) {
-                    addMessage("Сервер недоступен. Попробуйте позже.", "bot");
-                }
+                await ready;
+                const { reply } = getReply(userText, languageSelector.value, faq);
+                addMessage(reply, "bot");
             }
 
             sendBtn.addEventListener("click", sendMessage);

@@ -214,3 +214,15 @@ body {
     height: 400px;
   }
 }
+
+/* Дисклеймер внизу каждой страницы */
+.footer-disclaimer {
+    font-size: 0.85rem;
+    opacity: 0.85;
+    margin-top: 0.4rem;
+}
+
+.footer-disclaimer a {
+    color: inherit;
+    text-decoration: underline;
+}

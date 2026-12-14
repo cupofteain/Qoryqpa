@@ -1,0 +1,126 @@
+[
+  {
+    "keywords": [
+      "алаяқ",
+      "алдап",
+      "ақшамды",
+      "мошенн",
+      "обманул",
+      "украли деньги",
+      "scam",
+      "fraud",
+      "cheated"
+    ],
+    "priority": "low",
+    "question": {
+      "kz": "Мені алаяқтар алдады, не істеуім керек?",
+      "ru": "Меня обманули мошенники, что делать?",
+      "en": "I was scammed, what should I do?"
+    },
+    "answer": {
+      "kz": "1) Банкке дереу хабарласып, картаны бұғаттаңыз (банк қосымшасы арқылы немесе картаның артындағы нөмір бойынша). 2) Полицияға 102 нөмірі бойынша немесе qamqor.gov.kz сайты арқылы арыз беріңіз. 3) Банк немесе полиция арқылы алаяқтың шотын Антифрод-орталық арқылы бұғаттауға бастама жасауға болады. Банктердің ресми нөмірлері: gov.kz/situations/733.",
+      "ru": "1) Сразу заблокируйте карту через банк (в приложении или по номеру на обороте карты). 2) Подайте заявление в полицию по номеру 102 или на сайте qamqor.gov.kz. 3) Через банк или полицию можно инициировать блокировку счета мошенника через Антифрод-центр. Официальные номера банков: gov.kz/situations/733.",
+      "en": "1) Block your card right away through your bank (in the app or via the number on the back of the card). 2) Report it to the police: call 102 or use qamqor.gov.kz. 3) Through your bank or the police you can ask the Anti-fraud Centre to block the fraudster's account. Official bank numbers: gov.kz/situations/733."
+    }
+  },
+  {
+    "keywords": [
+      "смс",
+      "sms",
+      "қоңырау шал",
+      "звонят",
+      "звонок",
+      "служба безопасности",
+      "қауіпсіздік қызмет",
+      "сотрудник банка",
+      "перевести деньги",
+      "call from bank",
+      "security service",
+      "verification code",
+      "кодты",
+      "код из",
+      "код подтвержд",
+      "назвать код"
+    ],
+    "question": {
+      "kz": "Банктен немесе полициядан хабарласып, кодты не ақша аударуды сұрап жатыр. Не істеу керек?",
+      "ru": "Звонят из «банка» или «полиции» и просят код или перевод. Что делать?",
+      "en": "Someone claiming to be from a bank or the police asks for a code or a transfer. What should I do?"
+    },
+    "answer": {
+      "kz": "Бұл ең кең таралған алаяқтық схемасы: алаяқтар банк, полиция, прокуратура немесе басқа ұйым қызметкері болып таныстырады. Қоңырауды аяқтаңыз, SMS-кодты ешкімге айтпаңыз және ақша аудармаңыз. Ақпаратты тек ресми дереккөз арқылы тексеріңіз: банктің ресми нөміріне өзіңіз қоңырау шалыңыз.",
+      "ru": "Это самая распространенная схема: мошенники представляются сотрудниками банка, полиции, прокуратуры или других организаций. Положите трубку, никому не сообщайте SMS-код и не переводите деньги. Проверяйте информацию только через официальные источники: сами позвоните в банк по официальному номеру.",
+      "en": "This is the most common scheme: fraudsters pose as staff of a bank, the police, the prosecutor's office or other organisations. Hang up, never share an SMS code and do not transfer money. Check only through official sources: call your bank yourself on its official number."
+    }
+  },
+  {
+    "keywords": [
+      "пирамид",
+      "инвестиц",
+      "вложи",
+      "табыс уәде",
+      "кепілдендірілген табыс",
+      "гарантированн",
+      "pyramid",
+      "investment",
+      "guaranteed income"
+    ],
+    "question": {
+      "kz": "Қаржы пирамидасын қалай тануға болады?",
+      "ru": "Как распознать финансовую пирамиду?",
+      "en": "How do I recognise a pyramid scheme?"
+    },
+    "answer": {
+      "kz": "Қаржы пирамидасында ескі қатысушыларға төлем нақты бизнестен емес, жаңа салымшылардың ақшасынан жасалады. Жоғары кепілдендірілген табысқа уәде беру және жаңа адамдарды тартуды талап ету – басты белгілер. Пирамида құру мен басқару үшін ҚР Қылмыстық кодексінің 217-бабы, оны жарнамалау үшін 217-1-бабы бойынша жауапкершілік көзделген. Күдік болса, полицияға (102) хабарлаңыз.",
+      "ru": "В финансовой пирамиде выплаты старым участникам идут не от реального бизнеса, а из денег новых вкладчиков. Главные признаки – обещание высокого гарантированного дохода и требование привлекать новых людей. За создание и руководство пирамидой предусмотрена ответственность по ст. 217 УК РК, за ее рекламу – по ст. 217-1. При подозрениях сообщите в полицию (102).",
+      "en": "In a pyramid scheme, earlier members are paid from new investors' money, not from real business. Key signs: promises of high guaranteed returns and pressure to recruit others. Creating or running a pyramid is a crime under Article 217 of the Criminal Code of Kazakhstan, and advertising one under Article 217-1. If in doubt, report it to the police (102)."
+    }
+  },
+  {
+    "keywords": [
+      "наказан",
+      "жаза",
+      "ответственност",
+      "жауапкершілік",
+      "статья за мошенн",
+      "190",
+      "punishment",
+      "penalty for fraud",
+      "мошенничеств",
+      "алаяқтық үшін",
+      "for fraud"
+    ],
+    "question": {
+      "kz": "Алаяқтық үшін қандай жауапкершілік бар?",
+      "ru": "Какая ответственность за мошенничество?",
+      "en": "What is the penalty for fraud?"
+    },
+    "answer": {
+      "kz": "Алаяқтық – ҚР Қылмыстық кодексінің 190-бабы бойынша қылмыс. Жазаның мөлшері зиян көлеміне және мән-жайларға байланысты. Нақты жағдай бойынша заңгерге жүгініңіз.",
+      "ru": "Мошенничество – преступление по ст. 190 Уголовного кодекса РК. Размер наказания зависит от суммы ущерба и обстоятельств. По конкретной ситуации обратитесь к юристу.",
+      "en": "Fraud is a crime under Article 190 of the Criminal Code of Kazakhstan. The penalty depends on the amount of damage and the circumstances. For your specific case, consult a lawyer."
+    }
+  },
+  {
+    "keywords": [
+      "арыз",
+      "заявлен",
+      "полиц",
+      "қайда хабарлас",
+      "куда обратиться",
+      "report",
+      "police",
+      "qamqor"
+    ],
+    "question": {
+      "kz": "Алаяқтық туралы арызды қайда беруге болады?",
+      "ru": "Куда подать заявление о мошенничестве?",
+      "en": "Where do I report fraud?"
+    },
+    "answer": {
+      "kz": "Полицияға 102 нөмірі бойынша қоңырау шалыңыз немесе qamqor.gov.kz сайтында «Полицияға арыз беру» бөлімі арқылы онлайн өтініш қалдырыңыз. Аударым чектерін, хат-хабар скриншоттарын және алаяқтың нөмірін сақтап қойыңыз.",
+      "ru": "Позвоните в полицию по номеру 102 или подайте заявление онлайн на сайте qamqor.gov.kz в разделе «Подать заявление в полицию». Сохраните чеки переводов, скриншоты переписки и номер мошенника.",
+      "en": "Call the police on 102 or file a report online at qamqor.gov.kz (section \"Submit a statement to the police\"). Keep transfer receipts, screenshots of messages and the fraudster's number."
+    }
+  }
+]
