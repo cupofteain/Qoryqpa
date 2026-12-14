@@ -24,16 +24,107 @@
 </nav>
 
 <main class="container">
-    <section class="about-section">
-        <h1 data-text="aboutTitle">Біз туралы</h1>
-        <p data-text="aboutText">Qoryqpa — бұл адамдарға өз құқықтарын білуге...</p>
+    <section class="about-section lang-block" data-lang="kz">
+        <h1>Біз туралы</h1>
+        <p class="intro-text">Qoryqpa – Қазақстан азаматтарына өз құқықтарын білуге және қорғауға көмектесетін тегін құқықтық чат-бот. Ол қазақ, орыс және ағылшын тілдерінде заңның нақты баптарына сүйеніп, қысқа әрі түсінікті жауап береді.</p>
 
         <div class="about-card">
-            <h2 data-text="aboutMissionTitle">Миссиямыз</h2>
-            <p data-text="aboutMissionText">Әр азамат өз құқығын білуге және өзін қорғауға лайық...</p>
+            <h2>Неге «Qoryqpa»?</h2>
+            <p>«Қорықпа» – «қорықпа, сен жалғыз емессің» деген сөз. Жоба жеке оқиғадан басталды: менің інім, студент, өз еркінен тыс әскерге алынды. Сол кезде көптеген адамдар өз құқықтарын білмейтінін, ал заң көмегі жиі қымбат немесе тек орыс тілінде болатынын түсіндім.</p>
         </div>
 
-        <a href="chatbot.html" class="btn-primary" data-text="aboutBtn">Чат-ботқа өту</a>
+        <div class="about-card">
+            <h2>Миссиямыз</h2>
+            <p>Әр адам өз құқықтарын түсінуге және оларды қорғауға лайық. Біз құқықтық ақпаратты қарапайым, ана тілінде және баршаға қолжетімді етуді мақсат етеміз, ал күрделі жағдайда адамдарды тегін заң көмегіне бағыттаймыз.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>Qoryqpa қалай жұмыс істейді</h2>
+            <ul>
+                <li>Әр жауап нақты заң бабына сілтеме жасайды: заңдарды ойдан шығармайды.</li>
+                <li>Жасанды интеллект емес, мұқият жинақталған білім базасы: заң саласында дәлдік маңызды.</li>
+                <li>Қазақша сұрақты қазақ әріптерінсіз жазсаңыз да түсінеді («аскер» = «әскер»).</li>
+                <li>Сөйлесу тарихы сақталмайды: сұрақтарыңыз тек сізде қалады.</li>
+                <li>Қазір екі тақырып бар: әскери қызмет және алаяқтықтан қорғау.</li>
+            </ul>
+        </div>
+
+        <div class="about-card">
+            <h2>Авторы</h2>
+            <p>Еркежан Рамаш – QA-инженер және қазақ филологы. Тіл мен технологияның адамдарға әділдікке жол ашуына қызығады. Qoryqpa Гарвардтың CS50x курсының қорытынды жобасы ретінде басталды және «AI for Social Justice» зерттеуімен байланысты.</p>
+            <p><a href="https://doi.org/10.5281/zenodo.17277574" target="_blank" rel="noopener">«AI for Social Justice» зерттеуі</a> · <a href="https://github.com/cupofteain/Qoryqpa" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+
+        <p class="disclaimer">Qoryqpa заң кеңесі емес және заңгерді алмастырмайды. <a href="help.html">Заңгерге жүгіну →</a></p>
+        <a href="chatbot.html" class="btn-primary">Чат-ботқа өту</a>
+    </section>
+    <section class="about-section lang-block" data-lang="ru">
+        <h1>О нас</h1>
+        <p class="intro-text">Qoryqpa – бесплатный правовой чат-бот, который помогает жителям Казахстана знать и защищать свои права. Он дает короткие и понятные ответы на казахском, русском и английском языках со ссылкой на конкретные статьи закона.</p>
+
+        <div class="about-card">
+            <h2>Почему «Qoryqpa»?</h2>
+            <p>«Қорықпа» по-казахски значит «не бойся». Проект начался с личной истории: моего младшего брата, студента, забрали в армию против его воли. Тогда я поняла, что многие не знают своих прав, а юридическая помощь часто дорогая или доступна только на русском языке.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>Наша миссия</h2>
+            <p>Каждый человек заслуживает того, чтобы понимать и защищать свои права. Мы делаем правовую информацию простой, доступной на родном языке и бесплатной, а в сложных случаях направляем людей к бесплатной юридической помощи.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>Как работает Qoryqpa</h2>
+            <ul>
+                <li>Каждый ответ ссылается на конкретную статью закона: бот не выдумывает законы.</li>
+                <li>Не генеративный ИИ, а тщательно собранная база знаний: в праве важна точность.</li>
+                <li>Понимает казахский, даже если писать без казахских букв («аскер» = «әскер»).</li>
+                <li>История переписки не сохраняется: ваши вопросы остаются только у вас.</li>
+                <li>Сейчас две темы: воинская служба и защита от мошенничества.</li>
+            </ul>
+        </div>
+
+        <div class="about-card">
+            <h2>Автор</h2>
+            <p>Еркежан Рамаш – QA-инженер и казахский филолог. Ее интересует, как язык и технологии могут открыть людям доступ к справедливости. Qoryqpa начался как финальный проект гарвардского курса CS50x и связан с исследованием «AI for Social Justice».</p>
+            <p><a href="https://doi.org/10.5281/zenodo.17277574" target="_blank" rel="noopener">Исследование «AI for Social Justice»</a> · <a href="https://github.com/cupofteain/Qoryqpa" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+
+        <p class="disclaimer">Qoryqpa – не юридическая консультация и не заменяет юриста. <a href="help.html">Обратиться к юристу →</a></p>
+        <a href="chatbot.html" class="btn-primary">Перейти к чат-боту</a>
+    </section>
+    <section class="about-section lang-block" data-lang="en">
+        <h1>About us</h1>
+        <p class="intro-text">Qoryqpa is a free legal chatbot that helps people in Kazakhstan know and protect their rights. It gives short, clear answers in Kazakh, Russian and English, citing specific articles of the law.</p>
+
+        <div class="about-card">
+            <h2>Why "Qoryqpa"?</h2>
+            <p>"Qoryqpa" means "don't be afraid" in Kazakh. The project began with a personal story: my younger brother, a student, was taken into the army against his will. I realised that many people don't know their rights, and legal help is often expensive or available only in Russian.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>Our mission</h2>
+            <p>Everyone deserves to understand and defend their rights. We make legal information simple, free and available in people's own language, and in complex cases we point them to free legal aid.</p>
+        </div>
+
+        <div class="about-card">
+            <h2>How Qoryqpa works</h2>
+            <ul>
+                <li>Every answer cites a specific article of the law, so the bot never invents laws.</li>
+                <li>A carefully curated knowledge base instead of generative AI, because accuracy matters in law.</li>
+                <li>Understands Kazakh even when typed without Kazakh letters ("аскер" = "әскер").</li>
+                <li>No chat history is stored: your questions stay with you.</li>
+                <li>Current topics: military service and protection from fraud.</li>
+            </ul>
+        </div>
+
+        <div class="about-card">
+            <h2>Author</h2>
+            <p>Yerkezhan Ramash is a QA engineer and Kazakh philologist interested in how language and technology can open access to justice. Qoryqpa started as her final project for Harvard's CS50x and is connected to her research "AI for Social Justice".</p>
+            <p><a href="https://doi.org/10.5281/zenodo.17277574" target="_blank" rel="noopener">Research: "AI for Social Justice"</a> · <a href="https://github.com/cupofteain/Qoryqpa" target="_blank" rel="noopener">GitHub</a></p>
+        </div>
+
+        <p class="disclaimer">Qoryqpa is not legal advice and does not replace a lawyer. <a href="help.html">Get legal help →</a></p>
+        <a href="chatbot.html" class="btn-primary">Go to the chatbot</a>
     </section>
 </main>
 
@@ -43,5 +134,19 @@
 </footer>
 
 <script src="script.js"></script>
+<script>
+    // Показываем текст на языке, выбранном в меню
+    (function () {
+        const selector = document.getElementById("languageSelector");
+        function show() {
+            document.querySelectorAll(".lang-block").forEach(b => {
+                b.hidden = b.dataset.lang !== selector.value;
+            });
+        }
+        selector.addEventListener("change", show);
+        show();
+    })();
+</script>
+
 </body>
 </html>
